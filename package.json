@@ -3,7 +3,7 @@
   "version": "0.20.0",
   "description": "Persistent Zettelkasten memory for AI agents over a plain Markdown vault",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://github.com/szarkans/dont-forget",
   "repository": "https://github.com/szarkans/dont-forget",
   "exports": {

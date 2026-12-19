@@ -74,3 +74,7 @@ folder later. Finds your vaults for you instead of asking you to type a path.
 because its written by me, human. *mostly*.  
 no buzzwords, no ai-b2b-saas readmes, just straight to the point.  
 its breathtaking, isnt it?
+
+## License
+
+Original project material is licensed under [MITNC-1.0](LICENSE), a source-available license.

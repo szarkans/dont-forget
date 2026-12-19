@@ -6,7 +6,7 @@
   "author": {
     "name": "szarkans"
   },
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "hooks": [
     "./hooks/hooks.json"
   ],

@@ -87,4 +87,4 @@ skills.sh 支持的 agent —— 但只有 skills，没有会话启动时的摘�
 
 ## 许可证
 
-MIT
+项目原创内容采用 [MITNC-1.0](LICENSE)，源代码可用，但这不是开源许可证。
